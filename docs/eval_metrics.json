@@ -1,0 +1,22 @@
+{
+  "train_records": 134,
+  "test_records": 90,
+  "test_unique_entities": 40,
+  "total_possible_pairs": 4005,
+  "blocked_candidate_pairs": 82,
+  "pair_reduction_pct": 97.95,
+  "blocking_recall_pct": 100.0,
+  "pairwise_precision_pct": 94.74,
+  "pairwise_recall_pct": 100.0,
+  "pairwise_f1_pct": 97.3,
+  "review_queue_pairs": 6,
+  "feature_weights": {
+    "jaro_winkler": 0.942,
+    "char_3gram_tfidf_cos": 2.941,
+    "token_jaccard": 1.815,
+    "exact_clean_name": 0.534,
+    "phone_last8_match": 1.772,
+    "corp_domain_match": 1.233,
+    "city_match": 1.465
+  }
+}

@@ -1,0 +1,225 @@
+record_id,entity_id,company_name,city,phone,email,source
+REC-0034,ENT-014,Norhtern Hide Corp (Unit-3),Savar,+8801743734573,sales@northernhide.com.bd,invoice_crm
+REC-0110,ENT-048,RANGPUR TANNERY Pvt. Ltd.,Chattogram,+8801773352250,sales@rangpurtanne.com.bd,trade_fair_2025
+REC-0080,ENT-036,Dhamria Tannery Ltd.,Dhaka,+8801729103416,sales.dhamra5@gmail.com,invoice_crm
+REC-0079,ENT-036,Dhamrai Tannery,Hemayetpur,+8801729103416,sales.dhamra1@gmail.com,invoice_crm
+REC-0162,ENT-075,Beacon Leathercraft Pvt. Ltd.,Ashulia,,sales.beacon5@gmail.com,invoice_crm
+REC-0184,ENT-084,Sovereign Leather Industries Ltd.,Gazipur,+8801713387753,sourcing@sovereignlea.com.bd,buyer_excel
+REC-0145,ENT-067,Pacific Shoe Makers Ltd.,Gazipur,01768017466,sales.pacifi2@gmail.com,invoice_crm
+REC-0148,ENT-068,Atlas Hide & Skin Industries Ltd.,Dhaka,,sales.atlash6@gmail.com,buyer_excel
+REC-0070,ENT-032,Uttara Trade Links Pvt. Ltd.,Savar,01771676493,md@uttaratradel.com.bd,trade_fair_2025
+REC-0134,ENT-060,Dinajpur Footwear Limited,Tongi,,sales.dinajp7@gmail.com,trade_fair_2025
+REC-0126,ENT-055,Kushtia Leather Works,Chattogram,880-1782-366428,sales@kushtialeath.com.bd,invoice_crm
+REC-0005,ENT-003,Bengal Leathercraft Limited,Ashulia,+8801745799215,md@bengalleathe.com.bd,trade_fair_2025
+REC-0203,ENT-092,ONYX HIDE CORP Co.,Narayanganj,+8801747981379,export@onyxhidecorp.com.bd,buyer_excel
+REC-0055,ENT-024,Zenith Leatherware,Ashulia,,export@zenithleathe.com.bd,invoice_crm
+REC-0224,ENT-100,Platinum Footwear Co. (Unit-1),Tongi,01729 274289,export@platinumfoot.com.bd,invoice_crm
+REC-0035,ENT-015,Orient Last & Mould Co.,Tongi,01781632724,info@orientlastmo.com.bd,trade_fair_2025
+REC-0049,ENT-020,Surma Leather (BD) Ltd.,Tongi,+8801733236489,info@surmaleather.com.bd,directory_web
+REC-0172,ENT-078,Starlight Footwear (Unit-3),Dhaka,880-1744-340315,sales@starlightfoo.com.bd,trade_fair_2025
+REC-0038,ENT-016,Padma Footwear Co.,Ashulia,01746548373,sales.padmaf3@gmail.com,trade_fair_2025
+REC-0091,ENT-041,Rajshahi Silk & Leather (BD) Ltd.,Dhaka,01759 078081,sales@rajshahisilk.com.bd,directory_web
+REC-0170,ENT-077,Crescnet Tannery Limited,Chattogram,880-1738-979056,sales.cresce6@gmail.com,buyer_excel
+REC-0036,ENT-015,Orient Last & Mould Limited,Tongi,,md@orientlastmo.com.bd,buyer_excel
+REC-0157,ENT-072,Pioneer Tannery Pvt. Ltd.,Narayanganj,,sourcing@pioneertanne.com.bd,directory_web
+REC-0086,ENT-038,SreepurFootwear Pvt. Ltd.,Chattogram,01774 384798,sales@sreepurfootw.com.bd,trade_fair_2025
+REC-0115,ENT-050,Manikganj Letaher Co.,Hemayetpur,01734 911219,info@manikganjlea.com.bd,trade_fair_2025
+REC-0214,ENT-097,Silverline hSoes (BD) Ltd.,Narayanganj,01750 139821,sales.silver4@gmail.com,buyer_excel
+REC-0058,ENT-027,Gazipur Stitch Works Industries Ltd.,Dhaka,+8801711511086,export@gazipurstitc.com.bd,trade_fair_2025
+REC-0032,ENT-014,Northern Hide Corp Limited,Savar,880-1743-734573,md@northernhide.com.bd,trade_fair_2025
+REC-0161,ENT-074,Vertex Sourcing Limited,Hemayetpur,,md@vertexsourci.com.bd,trade_fair_2025
+REC-0187,ENT-086,Vortex Sourcing Co.,Ashulia,01788478539,md@vortexsourci.com.bd,directory_web
+REC-0198,ENT-091,Sapphire Shoe Works,Savar,01776748174,sales.sapphi5@gmail.com,trade_fair_2025
+REC-0042,ENT-018,Royal Craft Tannery Pvt. Ltd.,Savar,,export@royalcraftta.com.bd,directory_web
+REC-0094,ENT-043,Sylhet Footwear Co Limited,Dhaka,+8801751253022,sales.sylhet8@gmail.com,invoice_crm
+REC-0067,ENT-031,Mirpur Shoe Factory Limited,Chattogram,01724 499574,export@mirpurshoefa.com.bd,invoice_crm
+REC-0221,ENT-099,Bronze Craft BD (BD) Ltd.,Dhaka,+8801760971955,sales.bronze7@gmail.com,invoice_crm
+REC-0212,ENT-097,Silverline Shoes Co.,Narayanganj,880-1750-139821,sales.silver8@gmail.com,trade_fair_2025
+REC-0016,ENT-008,Heritage Leather Ltd.,Chattogram,,info@heritageleat.com.bd,directory_web
+REC-0081,ENT-036,Dhamrai Tannery,Hemayetpur,+8801729103416,export@dhamraitanne.com.bd,buyer_excel
+REC-0171,ENT-078,Starlight Footwear Industries Ltd.,Dhaka,880-1744-340315,sales.starli3@gmail.com,buyer_excel
+REC-0185,ENT-084,SovereignL eather,Gazipur,,export@sovereignlea.com.bd,directory_web
+REC-0143,ENT-065,Craftline Footwear Industries Ltd.,Savar,,export@craftlinefoo.com.bd,directory_web
+REC-0026,ENT-011,Karnaphuli Footwear Pvt. Ltd. (Unit-1),Hemayetpur,,md@karnaphulifo.com.bd,trade_fair_2025
+REC-0176,ENT-080,CONTINENTAL SHOES,Chattogram,,sales.contin6@gmail.com,trade_fair_2025
+REC-0066,ENT-031,Mirpur Shoe Factory Co.,Chattogram,+8801724499574,sales.mirpur3@gmail.com,invoice_crm
+REC-0105,ENT-046,Jesore Hide Traders,Ashulia,01758 948621,info@jessorehidet.com.bd,trade_fair_2025
+REC-0003,ENT-002,Bay Tannery Co.,Tongi,880-1773-537282,md@baytannery.com.bd,trade_fair_2025
+REC-0013,ENT-007,Greenline Footwear Ltd.,Narayanganj,,sales@greenlinefoo.com.bd,buyer_excel
+REC-0164,ENT-075,Beacon Leathercraft Co. (Unit-2),Ashulia,01758087829,md@beaconleathe.com.bd,buyer_excel
+REC-0120,ENT-052,Faridpur Hide Co Limited,Dhaka,+8801762321058,info@faridpurhide.com.bd,buyer_excel
+REC-0023,ENT-010,Jamuna Tannery Pvt. Ltd.,Hemayetpur,880-1712-040849,sales.jamuna4@gmail.com,trade_fair_2025
+REC-0118,ENT-052,Faridpur Hide Co Pvt. Ltd.,Dhaka,+8801762321058,md@faridpurhide.com.bd,trade_fair_2025
+REC-0124,ENT-054,Pabna Export Tannery Limited,Hemayetpur,880-1716-124704,md@pabnaexportt.com.bd,directory_web
+REC-0040,ENT-017,Quality Upper Mills,Savar,,info@qualityupper.com.bd,buyer_excel
+REC-0051,ENT-021,Teesta Footwear (BD) Ltd.,Dhaka,880-1793-704559,md@teestafootwe.com.bd,invoice_crm
+REC-0075,ENT-035,Tejgaon Polymer Soles (BD) Ltd.,Dhaka,+8801731815237,sales.tejgao7@gmail.com,invoice_crm
+REC-0056,ENT-025,Chittagong Hide Co (BD) Ltd.,Hemayetpur,880-1778-600766,sales.chitta8@gmail.com,trade_fair_2025
+REC-0033,ENT-014,Northern Hide Corp Limited,Dhaka,+8801743734573,md@northernhide.com.bd,trade_fair_2025
+REC-0043,ENT-018,Royal Craft Tannery (BD) Ltd.,Savar,880-1725-596266,sales.royalc4@gmail.com,invoice_crm
+REC-0160,ENT-074,Vertex Sourcing Limited,Dhaka,,export@vertexsourci.com.bd,directory_web
+REC-0092,ENT-042,Khulna Export Craft (BD) Ltd.,Savar,,sales.khulna7@gmail.com,invoice_crm
+REC-0180,ENT-082,Titan Sole Tech Pvt. Ltd. (Unit-3),Tongi,+8801752062418,export@titansoletec.com.bd,invoice_crm
+REC-0135,ENT-061,Global Step Sourcing (BD) Ltd.,Savar,+8801769767394,sales@globalstepso.com.bd,buyer_excel
+REC-0017,ENT-008,Heritage Leather Ltd.,Chattogram,,sales@heritageleat.com.bd,buyer_excel
+REC-0191,ENT-087,Noble Tannery Industries Ltd.,Tongi,,sourcing@nobletannery.com.bd,trade_fair_2025
+REC-0210,ENT-095,CobaltSole Mills (BD) Ltd.,Chattogram,01739 396210,sales@cobaltsolemi.com.bd,invoice_crm
+REC-0166,ENT-076,Meridian Shoes (BD) Ltd.,Savar,01713607456,md@meridianshoe.com.bd,directory_web
+REC-0142,ENT-064,Stride Tech BD (BD) Ltd. (Unit-3),Dhaka,01772 516112,md@stridetechbd.com.bd,invoice_crm
+REC-0183,ENT-083,Aurora Footwear Industries Ltd.,Savar,880-1742-343081,sales@aurorafootwe.com.bd,invoice_crm
+REC-0052,ENT-022,United Sole Polymers Co.,Savar,+8801725996467,sales.united2@gmail.com,buyer_excel
+REC-0019,ENT-009,Indus Sole Tech Pvt. Ltd. (Unit-3),Gazipur,880-1754-540504,export@indussoletec.com.bd,directory_web
+REC-0062,ENT-029,Ashulia Footwear Industries Ltd.,Ashulia,01746 093942,sales.ashuli3@gmail.com,buyer_excel
+REC-0195,ENT-089,Precision Footwear Limited,Dhaka,01754 873451,md@precisionfoo.com.bd,invoice_crm
+REC-0069,ENT-031,Mirpur Shoe Factory Co.,Dhaka,+8801724499574,sales.mirpur6@gmail.com,invoice_crm
+REC-0002,ENT-001,Apex Footwear Ltd. (Unit-3),Savar,880-1794-917924,md@apexfootwear.com.bd,invoice_crm
+REC-0044,ENT-018,Royal Craft Tannery Industries Ltd.,Savar,+8801725596266,sales@royalcraftta.com.bd,trade_fair_2025
+REC-0068,ENT-031,Mirpur hoe Factory Pvt. Ltd.,Chattogram,880-1724-499574,sales.mirpur7@gmail.com,directory_web
+REC-0168,ENT-077,Crescent Tannery Limited,Chattogram,,sales@crescenttann.com.bd,directory_web
+REC-0010,ENT-006,Falcon Sourcing Industries Ltd.,Tongi,+8801725499036,export@falconsourci.com.bd,buyer_excel
+REC-0177,ENT-081,Monarch Hide Export Co.,Savar,01769 669754,md@monarchhidee.com.bd,buyer_excel
+REC-0037,ENT-016,Padma Footwear (BD) Ltd.,Ashulia,+8801746548373,sales.padmaf8@gmail.com,trade_fair_2025
+REC-0146,ENT-067,Pacific Shoe Makers Limited,Gazipur,01768017466,sales.pacifi8@gmail.com,directory_web
+REC-0046,ENT-019,Savar Export Shoes Limited,Gazipur,880-1744-602546,info@savarexports.com.bd,directory_web
+REC-0216,ENT-098,Goldstar aTnnery (BD) Ltd.,Dhaka,01744 413100,sales.goldst2@gmail.com,buyer_excel
+REC-0223,ENT-100,Platinum Footwear Pvt. Ltd. (Unit-1),Tongi,,info@platinumfoot.com.bd,invoice_crm
+REC-0054,ENT-023,Vanguard Sourcing Limited,Chattogram,,md@vanguardsour.com.bd,trade_fair_2025
+REC-0089,ENT-040,Mymensingh Hide,Savar,01773997966,md@mymensinghhi.com.bd,buyer_excel
+REC-0154,ENT-071,Horizon Shoe Mills Ltd.,Savar,880-1737-952750,sourcing@horizonshoem.com.bd,trade_fair_2025
+REC-0199,ENT-091,SAPPHIRE SHOE WORKS (Unit-3),Savar,01776748174,sourcing@sapphireshoe.com.bd,buyer_excel
+REC-0211,ENT-096,Crimson Leather Co.,Dhaka,01793 297133,sales@crimsonleath.com.bd,directory_web
+REC-0097,ENT-044,Comilla Shoe Works Co.,Tongi,01786793002,sales.comill4@gmail.com,trade_fair_2025
+REC-0065,ENT-030,Tongi Leather Mills Ltd.,Hemayetpur,01763 943561,sales@tongileather.com.bd,directory_web
+REC-0113,ENT-049,Narsingdi Textile & Upper Ltd.,Gazipur,01750 980453,sales.narsin4@gmail.com,directory_web
+REC-0025,ENT-011,Karnaphuli Footwear Pvt. Ltd. (Unit-2),Hemayetpur,01738 848045,sales.karnap3@gmail.com,buyer_excel
+REC-0099,ENT-045,Bogra Leather Hub Limited,Savar,880-1793-384723,md@bograleather.com.bd,invoice_crm
+REC-0150,ENT-069,Summi Footwear Co.,Ashulia,,sales.summit5@gmail.com,trade_fair_2025
+REC-0014,ENT-007,Greenline Footear (BD) Ltd.,Dhaka,,sales.greenl3@gmail.com,trade_fair_2025
+REC-0053,ENT-022,United Sole Polymers Co. (Unit-1),Savar,,info@unitedsolepo.com.bd,buyer_excel
+REC-0152,ENT-070,CROWN LEATHER EXPORT Limited,Narayanganj,880-1746-563810,md@crownleather.com.bd,invoice_crm
+REC-0109,ENT-048,Rangpur Tannery,Chattogram,+8801773352250,export@rangpurtanne.com.bd,directory_web
+REC-0202,ENT-092,Onyx Hide Corp Industries Ltd.,Narayanganj,+8801747981379,sales.onyxhi3@gmail.com,trade_fair_2025
+REC-0057,ENT-026,Dhaka Artisan Shoes Co.,Tongi,,sales.dhakaa4@gmail.com,invoice_crm
+REC-0128,ENT-056,Feni Footwear,Savar,880-1737-628871,export@fenifootwear.com.bd,invoice_crm
+REC-0103,ENT-046,Jessore Hide Traders Limited (Unit-2),Ashulia,880-1758-948621,sales.jessor5@gmail.com,trade_fair_2025
+REC-0078,ENT-035,Tejgaon Polymer Soles Pvt. Ltd.,Dhaka,+8801731815237,sales.tejgao6@gmail.com,directory_web
+REC-0130,ENT-057,Noakhali Shoe Export,Narayanganj,+8801750074120,sales.noakha3@gmail.com,directory_web
+REC-0181,ENT-083,Aurora Footwear Co.,Savar,01742343081,sourcing@aurorafootwe.com.bd,buyer_excel
+REC-0090,ENT-041,Rajshahi Silk & Leather Pvt. Ltd.,Dhaka,,export@rajshahisilk.com.bd,trade_fair_2025
+REC-0122,ENT-053,Tangail Craft Shoes Co.,Tongi,+8801770297307,md@tangailcraft.com.bd,trade_fair_2025
+REC-0205,ENT-093,Amber Tannery Ltd.,Tongi,+8801733636448,info@ambertannery.com.bd,directory_web
+REC-0208,ENT-094,Ivory Footwear Limited,Dhaka,01793102319,info@ivoryfootwea.com.bd,directory_web
+REC-0218,ENT-098,Goldstar Tannery Co.,Dhaka,,sales.goldst7@gmail.com,trade_fair_2025
+REC-0028,ENT-012,LOTUS LEATHER GOODS (BD) Ltd.,Dhaka,+8801790247017,md@lotusleather.com.bd,invoice_crm
+REC-0200,ENT-091,Sapphire Shoe Works Industries Ltd.,Savar,01776 748174,sales.sapphi3@gmail.com,trade_fair_2025
+REC-0132,ENT-058,Cox Trade Sourcing (BD) Ltd.,Narayanganj,01790 629517,sourcing@coxtradesour.com.bd,directory_web
+REC-0101,ENT-045,Bogra Leahter Hub Industries Ltd.,Savar,,sales@bograleather.com.bd,directory_web
+REC-0095,ENT-043,Sylhet Footwear Co Limited,Hemayetpur,01751253022,sales@sylhetfootwe.com.bd,directory_web
+REC-0190,ENT-087,Noble Tannery Industries Ltd.,Tongi,+8801732560612,sales@nobletannery.com.bd,buyer_excel
+REC-0024,ENT-011,Karnaphuli Footwear Ltd.,Hemayetpur,880-1738-848045,export@karnaphulifo.com.bd,trade_fair_2025
+REC-0222,ENT-100,Platinum Footwear Limited,Tongi,01729274289,sourcing@platinumfoot.com.bd,directory_web
+REC-0136,ENT-061,Global Step Sourcing Pvt. Ltd.,Savar,01769767394,sourcing@globalstepso.com.bd,buyer_excel
+REC-0022,ENT-010,JAMUNA TANNERY Industries Ltd.,Dhaka,01712 040849,sales.jamuna3@gmail.com,buyer_excel
+REC-0155,ENT-071,Horizon Shoe Mills Pvt. Ltd.,Savar,01737 952750,md@horizonshoem.com.bd,trade_fair_2025
+REC-0030,ENT-013,Meghan Shoe Works Limited,Hemayetpur,01750 320687,info@meghnashoewo.com.bd,directory_web
+REC-0119,ENT-052,Faridpur Hide Co Co.,Dhaka,880-1762-321058,sales.faridp7@gmail.com,invoice_crm
+REC-0149,ENT-069,Summit Footwear (BD) Ltd.,Ashulia,,sales.summit1@gmail.com,directory_web
+REC-0197,ENT-090,Emerald Leather,Dhaka,01797 106795,md@emeraldleath.com.bd,buyer_excel
+REC-0188,ENT-086,Vortex Sourcing (BD) Ltd.,Ashulia,01788 478539,md@vortexsourci.com.bd,buyer_excel
+REC-0167,ENT-076,Meridian Shoes Ltd.,Savar,+8801713607456,sales.meridi8@gmail.com,invoice_crm
+REC-0047,ENT-019,Savar Export Shoes Industries Ltd. (Unit-2),Gazipur,880-1744-602546,info@savarexports.com.bd,trade_fair_2025
+REC-0083,ENT-037,HEMAYETPUR LEATHER Pvt. Ltd.,Dhaka,880-1725-237986,md@hemayetpurle.com.bd,buyer_excel
+REC-0102,ENT-046,Jessore Hide Traders (BD) Ltd.,Ashulia,01758948621,sourcing@jessorehidet.com.bd,buyer_excel
+REC-0174,ENT-079,Imperial Leather Co.,Dhaka,+8801770559625,info@imperialleat.com.bd,directory_web
+REC-0209,ENT-095,Cobalt Sole Mills Industries Ltd.,Chattogram,01739 396210,info@cobaltsolemi.com.bd,invoice_crm
+REC-0159,ENT-073,Sterling Footwear Industries Ltd.,Savar,01712484391,export@sterlingfoot.com.bd,directory_web
+REC-0007,ENT-004,Delta Shoe Industries Ltd.,Gazipur,+8801735032472,sales.deltas6@gmail.com,invoice_crm
+REC-0121,ENT-053,Tangail Craft Shoes Ltd.,Tongi,+8801770297307,md@tangailcraft.com.bd,invoice_crm
+REC-0015,ENT-007,Greenline Footwear Co.,Narayanganj,+8801736306213,info@greenlinefoo.com.bd,invoice_crm
+REC-0151,ENT-070,Crown Leather Export Ltd.,Narayanganj,,sales@crownleather.com.bd,invoice_crm
+REC-0085,ENT-038,Sreepur Footwear Pvt. Ltd.,Chattogram,01774 384798,info@sreepurfootw.com.bd,directory_web
+REC-0204,ENT-092,Onyx Hide Corp Limited,Narayanganj,880-1747-981379,md@onyxhidecorp.com.bd,buyer_excel
+REC-0004,ENT-002,Bay aTnnery Limited,Dhaka,880-1773-537282,md@baytannery.com.bd,directory_web
+REC-0182,ENT-083,Aurora ootwear,Savar,+8801742343081,md@aurorafootwe.com.bd,buyer_excel
+REC-0114,ENT-050,Manikganj Leather Pvt. Ltd.,Hemayetpur,01734 911219,export@manikganjlea.com.bd,buyer_excel
+REC-0179,ENT-082,Titan Sole Tech (BD) Ltd.,Tongi,880-1752-062418,sales.titans1@gmail.com,buyer_excel
+REC-0140,ENT-063,Metro Sole Industries Co.,Ashulia,01788 205182,export@metrosoleind.com.bd,buyer_excel
+REC-0093,ENT-042,Khulna Export Crft Co.,Savar,01741 989112,sales@khulnaexport.com.bd,invoice_crm
+REC-0059,ENT-027,Gazipur Sticth Works Limited (Unit-1),Dhaka,+8801711511086,md@gazipurstitc.com.bd,buyer_excel
+REC-0175,ENT-080,Continental Shoes Pvt. Ltd.,Chattogram,01786 938341,md@continentals.com.bd,buyer_excel
+REC-0131,ENT-057,Noakhali Shoe Export Limited,Narayanganj,880-1750-074120,sourcing@noakhalishoe.com.bd,directory_web
+REC-0217,ENT-098,Goldstar Tannery Limited (Unit-2),Chattogram,880-1744-413100,export@goldstartann.com.bd,trade_fair_2025
+REC-0048,ENT-020,Surma Leather (BD) Ltd.,Tongi,880-1733-236489,export@surmaleather.com.bd,invoice_crm
+REC-0189,ENT-087,Noble Tannery (BD) Ltd.,Tongi,,sales.noblet3@gmail.com,buyer_excel
+REC-0027,ENT-012,Lotus Leather Goods Ltd.,Dhaka,,export@lotusleather.com.bd,directory_web
+REC-0123,ENT-053,Tangail CraftShoes Limited (Unit-1),Dhaka,+8801770297307,sourcing@tangailcraft.com.bd,directory_web
+REC-0087,ENT-038,Sreepur Footwear Pvt. Ltd.,Chattogram,880-1774-384798,sales.sreepu5@gmail.com,directory_web
+REC-0186,ENT-085,Paramount Shoes Pvt. Ltd.,Dhaka,01745 125174,sales.paramo3@gmail.com,directory_web
+REC-0156,ENT-071,Horizon Shoe Mills Limited (Unit-2),Savar,01737 952750,info@horizonshoem.com.bd,directory_web
+REC-0021,ENT-010,Jamuna Tannery Ltd.,Hemayetpur,01712040849,sales@jamunatanner.com.bd,buyer_excel
+REC-0173,ENT-078,Starlight Footwear Co. (Unit-2),Hemayetpur,,sales.starli7@gmail.com,directory_web
+REC-0011,ENT-006,Falcon Sourcing,Dhaka,+8801725499036,sourcing@falconsourci.com.bd,invoice_crm
+REC-0031,ENT-014,Northern Hide Corp Co.,Savar,01743734573,sales.northe4@gmail.com,buyer_excel
+REC-0194,ENT-088,Classic Wakl BD Pvt. Ltd.,Dhaka,+8801771917719,info@classicwalkb.com.bd,invoice_crm
+REC-0125,ENT-054,Pabna Export Tannery (BD) Ltd. (Unit-2),Hemayetpur,+8801716124704,sourcing@pabnaexportt.com.bd,directory_web
+REC-0153,ENT-070,CrownLeather Export Pvt. Ltd.,Narayanganj,01746563810,md@crownleather.com.bd,directory_web
+REC-0098,ENT-044,Comilla Shoe Works Pvt. Ltd.,Tongi,880-1786-793002,sales@comillashoew.com.bd,trade_fair_2025
+REC-0018,ENT-009,Indus Sole Tech,Gazipur,01754 540504,sales.induss6@gmail.com,invoice_crm
+REC-0207,ENT-094,Ivory Footwear (BD) Ltd.,Dhaka,01793102319,sourcing@ivoryfootwea.com.bd,invoice_crm
+REC-0107,ENT-047,Barisal Footwear (BD) Ltd.,Dhaka,880-1797-706632,sales.barisa7@gmail.com,trade_fair_2025
+REC-0117,ENT-052,Faridpur Hide Co Pvt. Ltd.,Dhaka,880-1762-321058,export@faridpurhide.com.bd,buyer_excel
+REC-0001,ENT-001,Apex Footwear Ltd.,Dhaka,01794 917924,sales.apexfo3@gmail.com,invoice_crm
+REC-0196,ENT-090,Emerald Leather Ltd.,Dhaka,+8801797106795,info@emeraldleath.com.bd,invoice_crm
+REC-0144,ENT-066,EcoTan Leather Limited,Dhaka,,export@ecotanleathe.com.bd,buyer_excel
+REC-0178,ENT-081,MONARCH HIDE EXPORT (BD) Ltd. (Unit-1),Savar,01769 669754,export@monarchhidee.com.bd,buyer_excel
+REC-0072,ENT-034,Motijheel Export House (BD) Ltd.,Dhaka,880-1756-237229,sales.motijh8@gmail.com,directory_web
+REC-0147,ENT-067,Pacific Shoe Makers Pvt. Ltd.,Gazipur,880-1768-017466,export@pacificshoem.com.bd,invoice_crm
+REC-0074,ENT-034,Motijheel Eport House Pvt. Ltd.,Dhaka,01756 237229,sourcing@motijheelexp.com.bd,directory_web
+REC-0039,ENT-016,Padma Footwaer Industries Ltd.,Dhaka,01746548373,sourcing@padmafootwea.com.bd,invoice_crm
+REC-0104,ENT-046,Jessore Hide Traders Industries Ltd. (Unit-2),Ashulia,,sourcing@jessorehidet.com.bd,buyer_excel
+REC-0192,ENT-087,NOBLE TANNERY Limited (Unit-1),Tongi,01732560612,sales.noblet4@gmail.com,invoice_crm
+REC-0008,ENT-005,Eastern Hide Export,Dhaka,+8801738924260,info@easternhidee.com.bd,buyer_excel
+REC-0213,ENT-097,Silverline Shoes Co.,Dhaka,880-1750-139821,md@silverlinesh.com.bd,buyer_excel
+REC-0029,ENT-013,Meghna Shoe Works Ltd.,Dhaka,+8801750320687,md@meghnashoewo.com.bd,directory_web
+REC-0100,ENT-045,Bogra Leathe rHub Industries Ltd.,Savar,,md@bograleather.com.bd,trade_fair_2025
+REC-0165,ENT-076,Meridian Shoes Industries Ltd.,Savar,,sales.meridi7@gmail.com,trade_fair_2025
+REC-0063,ENT-030,Tongi Leather Mills Limited,Hemayetpur,01763 943561,md@tongileather.com.bd,invoice_crm
+REC-0009,ENT-005,Eastern Hide Export Ltd. (Unit-1),Narayanganj,,sales.easter6@gmail.com,invoice_crm
+REC-0106,ENT-047,Barisal Footwear Industries Ltd.,Dhaka,+8801797706632,sales.barisa6@gmail.com,invoice_crm
+REC-0129,ENT-056,Feni Footwar Ltd.,Savar,+8801737628871,export@fenifootwear.com.bd,trade_fair_2025
+REC-0219,ENT-099,Bronze Craft BD Industries Ltd.,Ashulia,880-1760-971955,info@bronzecraftb.com.bd,trade_fair_2025
+REC-0108,ENT-047,Barisal Footwear Pvt. Ltd.,Dhaka,01797 706632,info@barisalfootw.com.bd,invoice_crm
+REC-0077,ENT-035,Tejgaon Polymer Soles (Unit-3),Dhaka,01731815237,info@tejgaonpolym.com.bd,trade_fair_2025
+REC-0139,ENT-062,Prime Walk Exports Limited,Savar,01743 225441,sales.primew6@gmail.com,buyer_excel
+REC-0127,ENT-056,Feni Footwear Limited,Dhaka,,info@fenifootwear.com.bd,buyer_excel
+REC-0020,ENT-010,Jamuna Tannery Ltd.,Hemayetpur,01712 040849,info@jamunatanner.com.bd,buyer_excel
+REC-0073,ENT-034,Motijheel Export Hose Pvt. Ltd. (Unit-3),Dhaka,880-1756-237229,export@motijheelexp.com.bd,invoice_crm
+REC-0045,ENT-019,Savar Export Shoes Pvt. Ltd.,Gazipur,880-1744-602546,sourcing@savarexports.com.bd,trade_fair_2025
+REC-0163,ENT-075,Beacon Leathercraft,Ashulia,+8801758087829,sales@beaconleathe.com.bd,invoice_crm
+REC-0060,ENT-028,Narayanganj Tanners Limited,Dhaka,01749999228,sales@narayanganjt.com.bd,buyer_excel
+REC-0201,ENT-091,Sapphire Shoe Wrks Industries Ltd.,Savar,880-1776-748174,export@sapphireshoe.com.bd,buyer_excel
+REC-0158,ENT-073,Sterling Footwear Industries Ltd.,Savar,+8801712484391,sourcing@sterlingfoot.com.bd,invoice_crm
+REC-0116,ENT-051,Munshiganj Footwear Pvt. Ltd.,Savar,+8801749196602,sourcing@munshiganjfo.com.bd,buyer_excel
+REC-0137,ENT-061,Global Step Sourcing Limited (Unit-3),Savar,01769767394,export@globalstepso.com.bd,buyer_excel
+REC-0112,ENT-048,Rangpur Tannery (BD) Ltd. (Unit-3),Chattogram,,sales.rangpu2@gmail.com,trade_fair_2025
+REC-0084,ENT-038,Sreepur Footwear,Chattogram,880-1774-384798,export@sreepurfootw.com.bd,trade_fair_2025
+REC-0050,ENT-020,Surma Leather Limited,Tongi,01733236489,sales.surmal4@gmail.com,trade_fair_2025
+REC-0215,ENT-098,Goldstar Tannery,Chattogram,880-1744-413100,sales@goldstartann.com.bd,directory_web
+REC-0141,ENT-064,Stride Tech BD Industries Ltd.,Chattogram,01772 516112,sourcing@stridetechbd.com.bd,trade_fair_2025
+REC-0006,ENT-003,Bengal Leathercraft (BD) Ltd.,Ashulia,+8801745799215,sales.bengal4@gmail.com,buyer_excel
+REC-0111,ENT-048,Rangpu Tannery Limited,Chattogram,,sourcing@rangpurtanne.com.bd,buyer_excel
+REC-0193,ENT-088,Classic Walk BD,Dhaka,01771 917719,sales@classicwalkb.com.bd,buyer_excel
+REC-0061,ENT-028,Narayanganj Tanners,Dhaka,,sales@narayanganjt.com.bd,trade_fair_2025
+REC-0169,ENT-077,Crsecent Tannery Limited,Chattogram,880-1738-979056,export@crescenttann.com.bd,directory_web
+REC-0220,ENT-099,Bronze Craft BD Ltd.,Ashulia,01760971955,info@bronzecraftb.com.bd,buyer_excel
+REC-0133,ENT-059,Brahmanbaria Leather Pvt. Ltd.,Chattogram,+8801749898562,info@brahmanbaria.com.bd,trade_fair_2025
+REC-0041,ENT-017,Quality Uppre Mills (BD) Ltd.,Savar,01779 145909,info@qualityupper.com.bd,invoice_crm
+REC-0206,ENT-093,Amebr Tannery Co.,Tongi,880-1733-636448,export@ambertannery.com.bd,invoice_crm
+REC-0138,ENT-062,Prime Walk Exports Co.,Savar,880-1743-225441,info@primewalkexp.com.bd,buyer_excel
+REC-0076,ENT-035,Tejgaon Polymer Soles Co.,Dhaka,+8801731815237,sales.tejgao3@gmail.com,trade_fair_2025
+REC-0088,ENT-039,Kaliakoir Shoe Tech Limited,Tongi,01789981157,info@kaliakoirsho.com.bd,trade_fair_2025
+REC-0064,ENT-030,TONGI LEATHER MILLS Limited,Hemayetpur,01763943561,sales@tongileather.com.bd,invoice_crm
+REC-0071,ENT-033,Banani Sourcing Hub,Dhaka,+8801790561615,info@bananisourci.com.bd,buyer_excel
+REC-0082,ENT-037,Hemayetpur Leather Industries Ltd.,Dhaka,01725237986,sales@hemayetpurle.com.bd,trade_fair_2025
+REC-0012,ENT-006,Falcon Sourcing Limited,Dhaka,01725 499036,sales.falcon5@gmail.com,directory_web
+REC-0096,ENT-044,Comilla Shoe Works (BD) Ltd.,Tongi,,md@comillashoew.com.bd,invoice_crm
